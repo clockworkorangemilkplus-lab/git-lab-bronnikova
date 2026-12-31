@@ -25,3 +25,14 @@ def transform_text(text: str, **kwargs) -> str:
     if kwargs.get("remove_spaces", False):
         result = result.replace(" ", "")
     return result
+
+
+def count_characters(text: str) -> dict[str, int]:
+    """Подсчитывает количество вхождений каждого символа в строку."""
+    char_counts: dict[str, int] = {}
+    for char in text:
+        if char in char_counts:
+            char_counts[char] += 1
+        else:
+            char_counts[char] = 1
+    return char_counts
