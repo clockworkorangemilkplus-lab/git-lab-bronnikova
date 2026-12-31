@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc " />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Untitled</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+</head>
+<body>
+<h1 id="лабораторная-работа">Лабораторная работа</h1>
+<h1 id="основы-языка-разметки-markdown">Основы языка разметки
+Markdown</h1>
+<h2 id="выполнила-бронникова-софья-фм-11-26">Выполнила: Бронникова Софья
+ФМ-11-26</h2>
+<p><strong>Почему разработчики любят Markdown</strong></p>
+<p><em>Markdown — это облегченный язык разметки, созданный для того,
+чтобы писать форматированный текст с помощью обычного текстового
+редактора. Его главная фишка в том, что исходный код документа остается
+легко читаемым даже без специального просмотра.</em></p>
+<p><em><strong>Где применяется разметка?</strong></em></p>
+<p>Сегодня этот формат стал стандартом в IT-индустрии и используется
+практически везде:</p>
+<ul>
+<li>Документация к проектам на GitHub (знаменитые файлы README.md).</li>
+<li>Сообщения в рабочих мессенджерах (Slack, Discord, Telegram).</li>
+<li>Ведение личных баз знаний в Notion или Obsidian.</li>
+</ul>
+<p><del>«Хороший инструмент не отвлекает от мыслей — он помогает их
+структурировать».</del></p>
+<p><strong>Пример обработки текста</strong></p>
+<p>С помощью Python можно легко превратить текст с разметкой в готовый
+HTML-код для сайта. Для этого используется библиотека markdown:</p>
+<pre><code>import markdown
+
+raw_text = &quot;# Привет!\nЭто **важный** текст со списком:\n- Пункт 1\n- Пункт 2&quot;
+html_output = markdown.markdown(raw_text)
+
+print(html_output)</code></pre>
+<h3 id="списки">Списки</h3>
+<ul>
+<li>Математический анализ</li>
+<li>Аналитическая геометрия</li>
+<li>Основы программирования</li>
+<li>Информатика</li>
+</ul>
+<p><strong>Четыре проблемы Ландау</strong></p>
+<ol type="1">
+<li>Гипотеза Гольдбаха</li>
+<li>Гипотеза о простых числах-близнецах</li>
+<li>Гипотеза Лежандра</li>
+<li>Проблема простых чисел вида n² + 1</li>
+</ol>
+<p><strong><em>Вложенный список</em></strong></p>
+<ol type="1">
+<li>Экстремальная регенерация и бессмертие
+<ul>
+<li>Медуза Turritopsis dohrnii
+<ul>
+<li>Способна возвращаться из взрослой стадии обратно в стадию
+полипа.</li>
+<li>Теоретически может повторять этот цикл бесконечно, избегая смерти от
+старости.</li>
+</ul></li>
+<li>Аксолотль
+<ul>
+<li>Восстанавливает не только утраченные конечности и хвост, но и части
+сердца, челюсти и даже участки головного мозга без образования
+шрамов.</li>
+</ul></li>
+</ul></li>
+<li>Сверхпрочная защита и выносливость
+<ul>
+<li>Тихоходка (водяной медведь)
+<ul>
+<li>Впадает в состояние криптобиоза, теряя до 99% воды в организме.</li>
+<li>Выдерживает температуры от -272 °C до +150 °C, давление на дне
+Марианской впадины и открытый космос.</li>
+</ul></li>
+<li>Глубоководный моллюск чешуеногий гастропод
+<ul>
+<li>Живет рядом с гидротермальными источниками при температуре до +400
+°C.</li>
+<li>Единственное известное животное, использующее сульфиды железа для
+построения собственной брони.</li>
+</ul></li>
+</ul></li>
+<li>Уникальная маскировка и мимикрия
+<ul>
+<li>Мимический осьминог
+<ul>
+<li>Меняет не только цвет и текстуру кожи, но и форму тела.</li>
+<li>Имитирует более 15 видов морских обитателей, включая морскую змею,
+крылатку и ската, в зависимости от того, какой хищник находится
+рядом.</li>
+</ul></li>
+<li>Жук-бомбардир
+<ul>
+<li>Хранит в брюшке два отдельных химических компонента.</li>
+<li>При опасности смешивает их, выстреливая во врага кипящей едкой
+жидкостью (около +100 °C) с громким хлопком.</li>
+</ul></li>
+</ul></li>
+</ol>
+<h3 id="ссылки-и-изображения">Ссылки и изображения</h3>
+<p><a
+href="https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Документация
+Markdown</a></p>
+<p><a
+href="https://ru.ruwiki.ru/wiki/%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B_%D0%9B%D0%B0%D0%BD%D0%B4%D0%B0%D1%83">Проблемы
+Ландау</a></p>
+<p><a
+href="https://science.mail.ru/news/47578-top-5-zhivotnyh-s-samymi-neveroyatnymi-sposobnostyami/">Топ-5
+животных с самыми невероятными способностями</a></p>
+<p><img
+src="https://e-ipar.ru/wp-content/uploads/2021/07/8768764867.jpg" />
+<img
+src="https://cdn.ruwiki.ru/commonswiki/files/5/5f/Plot_of_number_of_primes_between_consecutive_squares.png"
+alt="Гипотеза Лежандра" /> <img
+src="https://msiter.ru/sites/default/files/fields/node.article.field_feed_image/2025-07/_cover-markdown.jpg" />
+&gt;Создайте фрагменты блок цитаты с текстом &gt;Создайте фрагменты блок
+цитаты с текстом &gt;Создайте фрагменты блок цитаты с текстом
+&gt;Создайте фрагменты блок цитаты с текстом &gt;Создайте фрагменты блок
+цитаты с текстом &gt;Создайте фрагменты блок цитаты с текстом</p>
+<h3 id="таблица-и-разделители">Таблица и разделители</h3>
+<hr />
+<h4 id="students-grades">Student’s grades</h4>
+<table>
+<thead>
+<tr>
+<th>Студент</th>
+<th>Группа</th>
+<th style="text-align: center;">Оценка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Алекс Делардж</td>
+<td>ФМ-11-26</td>
+<td style="text-align: center;">5</td>
+</tr>
+<tr>
+<td>Декстер Морган</td>
+<td>ФМ-11-26</td>
+<td style="text-align: center;">5</td>
+</tr>
+<tr>
+<td>Эллиот Алдерсон</td>
+<td>ФМ-11-26</td>
+<td style="text-align: center;">5</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p>☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ
+☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ☸️🪷📿🕉️🪬🛕🏯⛩️🧘🏻‍♂️ૐ🧿🎎</p>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="" />помыть
+посуду</label></li>
+<li><label><input type="checkbox" checked="" />сдать ЛР №8</label></li>
+<li><label><input type="checkbox" />поиграть в гта 6</label></li>
+<li><label><input type="checkbox" />встретить маскина
+данила</label></li>
+</ul>
+<p>Эдмунд Ландау сформулировал четыре знаменитые проблемы о простых
+числах<sup><a href="#note1">[1]</a></sup>.</p>
+<p><a name="note1"></a><strong>[1]</strong> К ним относятся гипотеза
+Гольдбаха, проблема простых чисел-близнецов, гипотеза Лежандра и
+проблема чисел вида n² + 1.</p>
+<p><a href="https://markdownlivepreview.com/#note1">md file</a></p>
+</body>
+</html>
