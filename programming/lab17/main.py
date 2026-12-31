@@ -36,3 +36,14 @@ def count_characters(text: str) -> dict[str, int]:
         else:
             char_counts[char] = 1
     return char_counts
+
+
+if __name__ == "__main__":
+    print("1. Путь (t=5, v0=2, a=3):", calculate_distance(5, v0=2.0, a=3.0))
+    print("   Путь (только t=5, покой):", calculate_distance(5))
+
+    sample = "Привет мир Python"
+    print("2. Текст без изменений:", transform_text(sample))
+    print("   Верхний регистр + без пробелов:", transform_text(sample, to_upper=True, remove_spaces=True))
+
+    print("3. Частота символов в 'abracadabra':", count_characters("abracadabra"))
