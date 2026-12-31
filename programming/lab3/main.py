@@ -21,3 +21,21 @@ if __name__ == "__main__":
     write_matrix_to_file("matrix_a.txt", matrix_a)
     write_matrix_to_file("matrix_b.txt", matrix_b)
     print("Файлы matrix_a.txt и matrix_b.txt успешно созданы.")
+
+def read_matrix_from_file(filename: str) -> list[list[float]]:
+    """Считывает матрицу неизвестной размерности из файла с проверкой ошибок."""
+    matrix: list[list[float]] = []
+    try:
+        with open(filename, "r", encoding="utf-8") as file:
+            for line in file:
+                stripped = line.strip()
+                if stripped:
+                    row = [float(item) for item in stripped.split()]
+                    matrix.append(row)
+    except FileNotFoundError:
+        print(f"Ошибка: файл '{filename}' не найден.")
+        raise
+    except ValueError:
+        print(f"Ошибка: файл '{filename}' содержит некорректные данные.")
+        raise
+    return matrix
