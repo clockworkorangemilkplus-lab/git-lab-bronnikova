@@ -10,3 +10,18 @@ def calculate_distance(time: float, v0: float = 0.0, a: float = 0.0) -> float:
         Пройденный телом путь (м).
     """
     return v0 * time + (a * (time ** 2)) / 2
+
+
+def transform_text(text: str, **kwargs) -> str:
+    """Применяет текстовые преобразования на основе переданных kwargs.
+
+    Поддерживаемые ключи:
+        to_upper (bool): перевести текст в верхний регистр (по умолчанию False).
+        remove_spaces (bool): удалить пробелы из текста (по умолчанию False).
+    """
+    result = text
+    if kwargs.get("to_upper", False):
+        result = result.upper()
+    if kwargs.get("remove_spaces", False):
+        result = result.replace(" ", "")
+    return result
